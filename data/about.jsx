@@ -12,8 +12,7 @@ const about = [
     poczułam ograniczenia gotowych systemów zarządzania treścią. Chciałam mieć
     pełną kontrolę nad designem oraz strukturą strony. Z czasem jednak coraz
     bardziej zaczęło mnie ciekawić, jak to wszystko działa "pod spodem", dlatego
-    obecnie rozwijam się w kierunku technologii związanych z infrastrukturą i
-    DevOps oraz cyberbezpieczeństwem.
+    obecnie rozwijam umiejętności związane z systemami Linux i zagadnieniami DevOps, a także zgłębiam tematykę infrastruktury IT i cyberbezpieczeństwa.
   </>,
 
   <>
@@ -37,7 +36,7 @@ const about = [
 
   <>
     Poza technologią interesuję się kinem i literaturą, które wymykają się
-    oczywistym interpretacjom. Lubię też pisać, biegać i – ku rozpaczy moich sąsiadów – uczę się gry na gitarze elektrycznej.
+    oczywistym interpretacjom. Lubię też pisać i – ku rozpaczy moich sąsiadów – uczę się gry na gitarze elektrycznej.
   </>,
 ];
 

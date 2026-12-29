@@ -11,7 +11,7 @@ export default function Stack() {
         <Number articleIndex={"2."} />
         <h1 className="text-4xl font-black">Technologie</h1>
 
-        <div className="flex flex-col md:flex-row justify-around gap-5 md:gap-24 mt-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-24 mt-5">
           <article className="flex-1 my-6">
             <h2 className="text-2xl text-center mb-7">Frontend</h2>
 

@@ -4,22 +4,27 @@ const about = [
   <>
     Cześć! Jestem Junior Fullstack Developerem i studiuję Elektroniczne
     Przetwarzanie Informacji na Uniwersytecie Jagiellońskim – kierunek łączący
-    informatykę z projektowaniem i programowaniem usług informacyjnych. Zajmuję się tworzeniem aplikacji webowych – od projektu interfejsu aż do logiki biznesowej.
+    informatykę z projektowaniem i programowaniem usług informacyjnych. Zajmuję
+    się tworzeniem aplikacji webowych, od projektu interfejsu aż do logiki
+    biznesowej. Choć coraz częściej równie mocno co sam kod interesuje mnie to,
+    co dzieje się wokół niego, czyli w kontenerach, na serwerach i w sieci.
   </>,
 
   <>
-    Swoją przygodę z web developmentem zaczęłam, gdy pisząc własnego bloga
-    poczułam ograniczenia gotowych systemów zarządzania treścią. Chciałam mieć
-    pełną kontrolę nad designem oraz strukturą strony. Z czasem jednak coraz
-    bardziej zaczęło mnie ciekawić, jak to wszystko działa "pod spodem", dlatego
-    obecnie rozwijam umiejętności związane z systemami Linux i zagadnieniami DevOps, a także zgłębiam tematykę infrastruktury IT i cyberbezpieczeństwa.
+    Zaczynałam od własnego bloga i irytacji ograniczeniami gotowych CMS-ów. Chęć
+    przejęcia pełnej kontroli nad stroną szybko przerodziła się w ciekawość, jak
+    to wszystko działa „pod spodem”. Dziś obok samego programowania chętnie
+    grzebię w Linuksie i ruchu sieciowym, zgłębiam zagadnienia infrastruktury
+    IT, praktyki DevOps i wiedzę o cyberbezpieczeństwie. Większość wolnego czasu
+    spędzam teraz w VS Code lub w terminalu.
   </>,
 
   <>
-    W czasie wakacji rozwijałam swoje umiejętności w{" "}
+    W czasie wakacji miałam okazję sprawdzić swoje umiejętności w praktyce, a
+    konkretniej na stażu Web & Cloud Engineer w{" "}
     <span className="font-black">Nokii</span>, gdzie pracowałam nad aplikacjami
     webowymi związanymi z monitoringiem CI/CD oraz zarządzaniem sprzętem
-    laboratoryjnym. Należę też do sekcji IT{" "}
+    laboratoryjnym. Poza tym od ponad roku działam w sekcji IT{" "}
     <a
       href="https://sfi.pl/pl"
       className="font-black"
@@ -27,16 +32,17 @@ const about = [
       rel="noopener noreferrer"
     >
       Studenckiego Festiwalu Informatycznego
-      <img src={linkIcon} className="inline h-[1em] ml-1" />
+      <img src={linkIcon} alt="link-icon" className="inline h-[1em] ml-1" />
     </a>
-    . Podczas 21. edycji zajmowałam się rozwojem strony
-    internetowej, implementacją nowego designu oraz tworzeniem interfejsu
-    użytkownika do festiwalowej gry "Seek".
+    – podczas 21. edycji odpowiadałam za rozwój strony internetowej, wdrożenie
+    nowego designu oraz interfejs festiwalowej gry „Seek”, która cieszyła się
+    ogromną popularnością wśród uczestników.
   </>,
 
   <>
-    Poza technologią interesuję się kinem i literaturą, które wymykają się
-    oczywistym interpretacjom. Lubię też pisać i – ku rozpaczy moich sąsiadów – uczę się gry na gitarze elektrycznej.
+    Poza technologią zagłębiam się w kino i literaturę, które wymykają się
+    oczywistym interpretacjom. Lubię też pisać i – ku rozpaczy moich sąsiadów –
+    uczę się gry na gitarze elektrycznej.
   </>,
 ];
 

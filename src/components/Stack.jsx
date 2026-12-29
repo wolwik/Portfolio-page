@@ -17,10 +17,23 @@ export default function Stack() {
 
             <StackData fieldParam="frontend" />
           </article>
-          <article className="flex-1 my-6">
-            <h2 className="text-2xl text-center mb-7">Fullstack</h2>
 
-            <StackData fieldParam="fullstack" />
+          <article className="flex-1 my-6">
+            <h2 className="text-2xl text-center mb-7">Backend & Databases</h2>
+
+            <StackData fieldParam="backend&databases" />
+          </article>
+
+          <article className="flex-1 my-6">
+            <h2 className="text-2xl text-center mb-7">Systems & DevOps</h2>
+
+            <StackData fieldParam="systems&devops" />
+          </article>
+
+          <article className="flex-1 my-6">
+            <h2 className="text-2xl text-center mb-7">Networking</h2>
+
+            <StackData fieldParam="networking" />
           </article>
         </div>
       </div>

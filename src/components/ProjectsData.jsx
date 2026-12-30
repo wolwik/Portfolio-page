@@ -101,7 +101,9 @@ export default function Projects() {
 
   if (loading) return <p>Loading...</p>;
 
-  const featuredProjects = projects?.filter((proj) => proj.is_featured);
+  const featuredProjects = projects
+    ?.filter((proj) => proj.is_featured)
+    .sort((a, b) => a.sort_order - b.sort_order);
 
   return (
     <>
